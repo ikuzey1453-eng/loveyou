@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Ayımız Kutlu Olsun ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@200;300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== AÇILIŞ EKRANI ====== -->
+  <div id="splash-screen">
+    <div class="splash-bg-particles"></div>
+    <div class="splash-content">
+      <div class="splash-heart">❤️</div>
+      <h1 class="splash-title">Hoş Geldin Aşkım</h1>
+      <p class="splash-subtitle">Bugün bizim 4. ayımız</p>
+      <button id="surprise-btn" class="btn-splash">
+        <span class="btn-splash-text">Sürprizi Aç</span>
+        <span class="btn-splash-icon">💌</span>
+        <span class="btn-splash-glow"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ====== ANA İÇERİK ====== -->
+  <div id="main-content">
+
+    <!-- ====== HERO ====== -->
+    <section id="hero" class="section">
+      <div class="hero-bg-glow"></div>
+      <div class="hero-bg-glow secondary"></div>
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-photo-wrapper">
+            <div class="hero-photo-frame">
+              <div class="hero-photo-border"></div>
+              <img id="hero-photo" src="fotograflar/hero.jpg" alt="Aşkım" />
+              <div class="hero-photo-shine"></div>
+            </div>
+          </div>
+          <div class="hero-text-wrapper">
+            <div class="hero-badge">4 Ay ❤️</div>
+            <h1 id="hero-title" class="hero-title"></h1>
+            <p id="hero-text" class="hero-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== FOTOĞRAF GALERİSİ ====== -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 class="section-title">Anılarımız</h2>
+        <p class="section-subtitle text-center">Her karede saklı bir hikaye</p>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====== ZAMAN ÇİZELGESİ ====== -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <h2 class="section-title">Zaman Tünelimiz</h2>
+        <p class="section-subtitle text-center">Her anımız ayrı bir güzel</p>
+        <div class="timeline" id="timeline-container">
+          <div class="timeline-item" data-delay="0">
+            <div class="timeline-dot">❤️</div>
+            <div class="timeline-content glass">
+              <span class="timeline-tag">Başlangıç</span>
+              <h3>Tanıştığımız Gün</h3>
+              <p>İkimiz de bilmiyorduk… O an hayatımızın en güzel başlangıcıydı.</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-delay="200">
+            <div class="timeline-dot">💬</div>
+            <div class="timeline-content glass">
+              <span class="timeline-tag">İlk Adım</span>
+              <h3>İlk Mesajımız</h3>
+              <p>Ekranda beliren o ilk kelimeler… Kalbimin en hızlı attığı anlardan biriydi.</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-delay="400">
+            <div class="timeline-dot">📸</div>
+            <div class="timeline-content glass">
+              <span class="timeline-tag">İlk Kare</span>
+              <h3>İlk Fotoğrafımız</h3>
+              <p>O karede yan yana durmak bile yetmişti mutlu olmaya.</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-delay="600">
+            <div class="timeline-dot">🌹</div>
+            <div class="timeline-content glass">
+              <span class="timeline-tag">Unutulmaz</span>
+              <h3>İlk Buluşmamız</h3>
+              <p>O gün anladım ki sen her şeyden özelsin. Dakikalar saat gibi geldi.</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-delay="800">
+            <div class="timeline-dot">💖</div>
+            <div class="timeline-content glass">
+              <span class="timeline-tag">Bugün</span>
+              <h3>4. Ayımız</h3>
+              <p>4 ay boyunca her gün yeniden âşık oldum sana. Ve her geçen gün daha da çok seviyorum.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SAYAÇ ====== -->
+    <section id="counter" class="section">
+      <div class="container">
+        <h2 class="section-title">Birlikte Geçirdiğimiz Süre</h2>
+        <p class="section-subtitle text-center">Her saniyesi kıymetli</p>
+        <div class="counter-grid glass">
+          <div class="counter-box">
+            <span id="days" class="counter-number">00</span>
+            <span class="counter-label">Gün</span>
+          </div>
+          <div class="counter-divider">:</div>
+          <div class="counter-box">
+            <span id="hours" class="counter-number">00</span>
+            <span class="counter-label">Saat</span>
+          </div>
+          <div class="counter-divider">:</div>
+          <div class="counter-box">
+            <span id="minutes" class="counter-number">00</span>
+            <span class="counter-label">Dakika</span>
+          </div>
+          <div class="counter-divider">:</div>
+          <div class="counter-box">
+            <span id="seconds" class="counter-number">00</span>
+            <span class="counter-label">Saniye</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== NEDEN SENİ SEVİYORUM ====== -->
+    <section id="reasons" class="section">
+      <div class="container">
+        <h2 class="section-title">Neden Seni Seviyorum?</h2>
+        <p class="section-subtitle text-center">Her biri kalbimden kopan birer parça</p>
+        <div class="reason-card glass">
+          <div class="reason-icon" id="reason-icon">💖</div>
+          <div class="reason-box">
+            <p id="reason-text" class="reason-text">Butona bas ve keşfet...</p>
+          </div>
+          <button id="reason-btn" class="btn-primary">
+            <span>Yeni Bir Neden</span>
+            <span class="btn-sparkle">✨</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SÜRPRİZ ====== -->
+    <section id="surprise" class="section">
+      <div class="container">
+        <h2 class="section-title">Sana Bir Mektubum Var</h2>
+        <div class="surprise-card glass" id="surprise-card">
+          <div class="surprise-envelope-top"></div>
+          <div id="surprise-text" class="surprise-text"></div>
+          <canvas id="confetti-canvas"></canvas>
+        </div>
+        <div id="final-message" class="final-message">
+          <span class="final-heart-big">❤️</span>
+          <h3 class="final-title">Seni Çok Seviyorum</h3>
+          <span class="final-heart-big">❤️</span>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ====== LIGHTBOX ====== -->
+  <div id="lightbox" class="lightbox">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Kapat">✕</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <!-- ====== YILDIZLAR ====== -->
+  <div id="stars-container"></div>
+
+  <audio id="love-song" loop preload="auto">
+    <source src="mixkit-possible-dreams-599.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
